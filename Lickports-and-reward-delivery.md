@@ -46,11 +46,10 @@
 | 5-way pin header x2 | any | [RS link](https://uk.rs-online.com/web/p/pcb-headers/0467576)     | £ 0.30 each | |
 | 12V power supply    | any | [RS link](https://uk.rs-online.com/web/p/ac-dc-adapters/7023259) | £14 | We use 4-pin DIN connectors (only using 2 pins for power/gnd) instead of the standard connector options: [RS - male]( https://uk.rs-online.com/web/p/products/5336742/) / [RS - female](https://uk.rs-online.com/web/p/products/5332706/) 
 | **Reward Delivery**|                                                |              |              |                                                
-| Solenoid Valve| NResearch 225P011-21 2-Way NC Pinch Valve 12VDC|              |£60 x 2       | Gary Stevens: nresearchuk@btinternet.com           |                                        
-| Valve Driver  | CDS‐V01 (CoolDriveSolo Universal Valve Driver) |              |£16 x 2       | Gary Stevens: nresearchuk@btinternet.com           |
-| Silicone Tubing 1.6mm ID | Saint Gobain | [RS link](https://uk.rs-online.com/web/p/hose-pipe-flexible-tubes/4194373) | £33/15m |                 |
-| Silicone Tubing 0.8mm ID | Saint Gobain | [RS link](https://uk.rs-online.com/web/p/hose-pipe-flexible-tubes/3139454) | £36/15m |                 |
-
+| Solenoid Valve| NResearch 225P011-21 2-Way NC Pinch Valve 12VDC|            |£60 x 2       | Gary Stevens: nresearchuk@btinternet.com           |                                        
+| Valve Driver  | CDS‐V01 (CoolDriveSolo Universal Valve Driver) |            |£16 x 2       | Gary Stevens: nresearchuk@btinternet.com           |
+| Silicone Tubing 1.6mm ID | Saint Gobain | [RS link](https://uk.rs-online.com/web/p/hose-pipe-flexible-tubes/4194373) | £33/15m |   |              
+| Silicone Tubing 0.8mm ID | Saint Gobain | [RS link](https://uk.rs-online.com/web/p/hose-pipe-flexible-tubes/3139454) | £36/15m |   |             
 | Jam jars      | any big enough to fit valves     |      |    | Surround with acoustic foam, cut holes in lids for tubing |    |
 | Reward Reservoir | Custom printed                              | [repo link](https://github.com/SaleemLab/MatrixRigs/tree/main/3DPrinting/Lickport)   | n/a         | We attach to our shelving with velcro |
 | Tubing Luers  | Cole & Parmer, testing others                  |    ?          |  ?          |  Need 1.6mm-1.6mm ID and 1.6mm-0.8mm ID  | 
