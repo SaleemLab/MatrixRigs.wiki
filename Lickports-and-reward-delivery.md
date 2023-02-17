@@ -4,12 +4,9 @@
 1. Add solder to the tabs of the IR LEDs - try to keep the solder on the backside (opposite to LED position).
 2. Strip a small amount of the [colours] wire (only enough to solder to the LED) and solder the exposed wires.
 3. Place the wires (using helping hands) on the backside of the LEDs (colours x,y are power, a,b are ground). Apply the soldering iron to the connection and the solder should flow quickly and connect. Be careful not to overheat the LED. DO NOT add too much solder as this will prevent the LEDs being seated flush in the 3d printed lickport.
-
 4. Snip the IR sensor legs so they are ~2cm long. 
 5. Strip the [colours] wires and solder. Add heatshrink to these cables now. Solder the wires to the sensor [colour-leg combinations].
-
 6. Strip the wires and solder to the 5-pin connectors for each lickport (colour-order here). Colour the white part of the connector to make it easy to determine gnd, power and logic pins - this simplifies plugging into the breadboard.
-
 6. Use the tester circuit to ensure all the components are functioning.
 7. Heat the heatshrink around the IR sensor legs. Test the components are functioning again.
 
