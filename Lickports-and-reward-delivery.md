@@ -12,6 +12,8 @@
 |Part           | Model                                          | Link         | ~Price       | Notes                                          |                                     
 | ------------- | ---------------------------------------------- |--------------|--------------|------------------------------------------------|
 | Lickport      | Custom printed                                 | (see repo)   |n/a           |Printed in 2 parts, bottom piece and mid/top piece  |
+| IR Sensor x2  | OPL550                                         | [DigiKey Link](https://www.digikey.co.uk/product-detail/en/tt-electronics-optek-technology/OPL550/365-1115-ND/498718) | £1.30 each |  | Other sensors could work, as long as they have a logical voltage output                 |
+| IR LED x 2    | EMITTER IR 940NM 65MA 1206] | [DigiKey Link](https://www.digikey.co.uk/product-detail/en/everlight-electronics-co-ltd/IR26-21C-L110-TR8/1080-1357-1-ND/2676091?WT.srch=1&mkwid=sNI8BgcTk&pcrid=153586193741&pkw=_cat%3Adigikey.co.uk&pmt=b&pdv=c) | £0.37 each | Other IR emitters could work as light wavelength is compatible with sensor |
 | Silicone Tubing 1.6mm ID | Saint Gobain | [RS link](https://uk.rs-online.com/web/p/hose-pipe-flexible-tubes/4194373) | £33/15m |                 |
 | Silicone Tubing 0.8mm ID | Saint Gobain | [RS link](https://uk.rs-online.com/web/p/hose-pipe-flexible-tubes/3139454) | £36/15m |                 |
 | Solenoid Valve| NResearch 225P011-21 2-Way NC Pinch Valve 12VDC|              |£60 x 2       | Gary Stevens: nresearchuk@btinternet.com           |                                        
