@@ -19,3 +19,4 @@
 | Jam jars      | any big enough to fit valves     |      |    | Surround with acoustic foam, cut holes in lids for tubing |    |
 | Reward Reservoir | Custom printed                              | (see repo)    | n/a         | We attach to our shelving with velcro |
 | Tubing Luers  | Cole & Parmer, testing others                  |    ?          |  ?          |  Need 1/6 <-> 1.6 and 1.6 <-> 0.8 female/male combinations | 
+| 50ml Syringes x2 | any  | n/a | n/a | 
