@@ -1,8 +1,38 @@
 # Making the lickport
 
+## Soldering the electronics
+1. Add solder to the tabs of the IR LEDs - try to keep the solder on the backside (opposite to LED position).
+2. Strip a small amount of the [colours] wire (only enough to solder to the LED) and solder the exposed wires.
+3. Place the wires (using helping hands) on the backside of the LEDs (colours x,y are power, a,b are ground). Apply the soldering iron to the connection and the solder should flow quickly and connect. Be careful not to overheat the LED. DO NOT add too much solder as this will prevent the LEDs being seated flush in the 3d printed lickport.
+
+4. Snip the IR sensor legs so they are ~2cm long. 
+5. Strip the [colours] wires and solder. Add heatshrink to these cables now. Solder the wires to the sensor [colour-leg combinations].
+
+6. Strip the wires and solder to the 5-pin connectors for each lickport (colour-order here). Colour the white part of the connector to make it easy to determine gnd, power and logic pins - this simplifies plugging into the breadboard.
+
+6. Use the tester circuit to ensure all the components are functioning.
+7. Heat the heatshrink around the IR sensor legs. Test the components are functioning again.
+
+
+## Assembling the lickport
+1. Print the bottom and top parts using a 3D printer. We use an Ultimaker. Ensure the plastic is opaque to IR light.
+2. Trim the rafts and remove supports from the 3D printed parts.
+3. Tap an M3 hole in the bottom piece (recommend tap ease!) - this will secure the lickport to a thorlabs post.
+4. Ensure the bottom piece is the correct size for the thorlabs post (printers can vary). If it's too small, file it large enough to slide on.
+5. File/sand the bottom of the top piece so it is smooth and then glue the botton and top pieces together (image)
+6. Check the tubing holes in the top piece are large enough for your reward tubing (0.8mm ID). If not, enlarge them using a file. Do not be too rough with the 3d printed part.
+7. Place one of the LEDs in the cutout at the bottom of the lickport top-piece. Hold it securely in place with a blunt (tip snipped) needle and make sure it is seated flush in the hole. Add a tiny amount of superglue that should flow around the LED. 
+8. After the superglue has set (few secondS), remove the needle. Hopefully it is not stuck, if it is, a small amount of force should remove it.
+9. Repeat step 7-8 for the other LED. If you added too much solder for the 2 LEDs to both sit flush, you can try and trim it.
+10. Place both the sensors on the top platform of the lickport. The dome-shaped sensor should just poke out over the plastic and be aligned with the tube hole and IR LED. Test that the IR beams are being detected using the tester circuit. Importantly, each sensor should only be activated by it's corresponding LED (test by covering each LED at a time). If a sensor is activated by both LEDs either it is in the wrong place or the LED is not seated properly.
+11. Once happy with the positioning of the sensors, apply a small amount of superglue to the top platform of the lickport and hold the sensor in place. Repeat this for the other sensor. Ensure the IR beam is appropriate throughout this process, using the tester circuit.
+12. Once the parts are set in place, apply epoxy resin or a hot glue gun to secure them.
+13. You can test the lickport is assembled correctly using a small opaque material to simulate a mouse tongue. The beam should break when the material is close to the tubing.
+
 
 
 # Making the reward reservoirs and tubing
+1. Print the lickport reservoir using a 3d printer. 
 
 
 
