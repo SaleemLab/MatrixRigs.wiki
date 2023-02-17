@@ -20,3 +20,5 @@
 | Reward Reservoir | Custom printed                              | (see repo)    | n/a         | We attach to our shelving with velcro |
 | Tubing Luers  | Cole & Parmer, testing others                  |    ?          |  ?          |  Need 1/6 <-> 1.6 and 1.6 <-> 0.8 female/male combinations | 
 | 50ml Syringes x2 | any  | n/a | n/a | 
+| 10-way Ribbon cable | any | [RS link](https://uk.rs-online.com/web/p/ribbon-cable/2140677) | £30/25m |  |
+| 5-way pin header x2 | any | [RS link](https://uk.rs-online.com/web/p/pcb-headers/0467576)     | £ 0.30 each | |
