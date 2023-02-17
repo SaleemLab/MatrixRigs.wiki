@@ -17,4 +17,4 @@
 | Solenoid Valve| NResearch 225P011-21 2-Way NC Pinch Valve 12VDC|              |£60 x 2       | Gary Stevens: nresearchuk@btinternet.com           |                                        
 | Valve Driver  | CDS‐V01 (CoolDriveSolo Universal Valve Driver) |              |£16 x 2       | Gary Stevens: nresearchuk@btinternet.com           |
 | 
-| Jam jars      | any big enough to fit valves                   |              |              |                                                    |
+| Jam jars      | any big enough to fit valves                   |              |              | Surround with acoustic foam, cut holes in lids for tubing |    |
