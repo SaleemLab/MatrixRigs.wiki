@@ -9,9 +9,8 @@
 
 # Parts list
 
-|Part           | Model                                          | Link         | ~Price       | Notes        |                                      |
+|Part           | Model                                          | Link         | ~Price       | Notes             |                                      |
 | ------------- | ---------------------------------------------- |--------------|--------------|--------------------|
-
 | Lickport      | Custom printed      | (see repo)   |n/a    |Printed in 2 parts, bottom piece and mid/top piece  |
 | Silicone Tubing 1.6mm ID | Saint Gobain | [RS link](https://uk.rs-online.com/web/p/hose-pipe-flexible-tubes/4194373) | £33/15m |                 |
 | Silicone Tubing 0.8mm ID | Saint Gobain | [RS link](https://uk.rs-online.com/web/p/hose-pipe-flexible-tubes/3139454) | £36/15m |                 |
