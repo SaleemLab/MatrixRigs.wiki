@@ -58,3 +58,4 @@
 | Breadboard | any  | n/a | n/a | 
 | Jumper Cables | any  | n/a | n/a | 
 | 560 &Omega; resistors | any | n/a | n/a |
+| Microcontroller | Arduino Nano Every | £14.50 | Any microncontroller that can perform [external interrupts](https://www.arduino.cc/reference/en/language/functions/external-interrupts/attachinterrupt/) should work using our code logic.
