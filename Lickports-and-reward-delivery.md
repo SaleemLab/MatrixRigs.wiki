@@ -57,4 +57,4 @@
 | 12V power supply    | any | [RS link](https://uk.rs-online.com/web/p/ac-dc-adapters/7023259) | £14 | We use 4-pin DIN connectors (only using 2 pins for power/gnd) instead of the standard connector options: [RS - male]( https://uk.rs-online.com/web/p/products/5336742/) / [RS - female](https://uk.rs-online.com/web/p/products/5332706/) 
 | Breadboard | any  | n/a | n/a | 
 | Jumper Cables | any  | n/a | n/a | 
-| 560 &omega; resistors | any | n/a | n/a |
+| 560 &Omega; resistors | any | n/a | n/a |
