@@ -24,3 +24,4 @@
 | 50ml Syringes x2 | any  | n/a | n/a | 
 | 10-way Ribbon cable | any | [RS link](https://uk.rs-online.com/web/p/ribbon-cable/2140677) | £30/25m |  |
 | 5-way pin header x2 | any | [RS link](https://uk.rs-online.com/web/p/pcb-headers/0467576)     | £ 0.30 each | |
+| 12V power supply    | any | [RS link](Ansmann 12W Plug-In AC/DC Adapter 3V dc Output, 1A Output) | £14 | We use 4-pin DIN connectors (only using 2 pins for power/gnd) instead of the standard connector options: [RS - male]( https://uk.rs-online.com/web/p/products/5336742/) / [RS - female](https://uk.rs-online.com/web/p/products/5332706/) 
