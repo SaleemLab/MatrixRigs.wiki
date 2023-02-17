@@ -20,7 +20,7 @@
 | Valve Driver  | CDS‐V01 (CoolDriveSolo Universal Valve Driver) |              |£16 x 2       | Gary Stevens: nresearchuk@btinternet.com           |
 | Jam jars      | any big enough to fit valves     |      |    | Surround with acoustic foam, cut holes in lids for tubing |    |
 | Reward Reservoir | Custom printed                              | [repo link](https://github.com/SaleemLab/MatrixRigs/tree/main/3DPrinting/Lickport)   | n/a         | We attach to our shelving with velcro |
-| Tubing Luers  | Cole & Parmer, testing others                  |    ?          |  ?          |  Need 1/6 <-> 1.6 and 1.6 <-> 0.8 female/male combinations | 
+| Tubing Luers  | Cole & Parmer, testing others                  |    ?          |  ?          |  Need 1.6mm-1.6mm ID and 1.6mm-0.8mm ID  | 
 | 50ml Syringes x2 | any  | n/a | n/a | 
 | 10-way Ribbon cable | any | [RS link](https://uk.rs-online.com/web/p/ribbon-cable/2140677) | £30/25m |  |
 | 5-way pin header x2 | any | [RS link](https://uk.rs-online.com/web/p/pcb-headers/0467576)     | £ 0.30 each | |
