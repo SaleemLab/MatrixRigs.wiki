@@ -44,7 +44,6 @@
 | IR LED x 2    | EMITTER IR 940NM 65MA 1206] | [DigiKey Link](https://www.digikey.co.uk/product-detail/en/everlight-electronics-co-ltd/IR26-21C-L110-TR8/1080-1357-1-ND/2676091?WT.srch=1&mkwid=sNI8BgcTk&pcrid=153586193741&pkw=_cat%3Adigikey.co.uk&pmt=b&pdv=c) | £0.37 each | Other IR emitters could work as light wavelength is compatible with sensor |
 | 10-way Ribbon cable | any | [RS link](https://uk.rs-online.com/web/p/ribbon-cable/2140677) | £30/25m |  |
 | 5-way pin header x 2| any | [RS link](https://uk.rs-online.com/web/p/pcb-headers/0467576)     | £ 0.30 each | |
-| 12V power supply    | any | [RS link](https://uk.rs-online.com/web/p/ac-dc-adapters/7023259) | £14 | We use 4-pin DIN connectors (only using 2 pins for power/gnd) instead of the standard connector options: [RS - male]( https://uk.rs-online.com/web/p/products/5336742/) / [RS - female](https://uk.rs-online.com/web/p/products/5332706/) 
 | **Reward Delivery**|                                                |              |              |                                                
 | Solenoid Valve x 2| NResearch 225P011-21 2-Way NC Pinch Valve 12VDC|            |£60each    | Gary Stevens: nresearchuk@btinternet.com           |                                        
 | Valve Driver x 2 | CDS‐V01 (CoolDriveSolo Universal Valve Driver) |            |£16each   | Gary Stevens: nresearchuk@btinternet.com           |
@@ -54,3 +53,8 @@
 | Reward Reservoir | Custom printed                              | [repo link](https://github.com/SaleemLab/MatrixRigs/tree/main/3DPrinting/Lickport)   | n/a         | We attach to our shelving with velcro |
 | Tubing Luers  | Cole & Parmer, testing others                  |    ?          |  ?          |  Need 1.6mm-1.6mm ID and 1.6mm-0.8mm ID  | 
 | 50ml Syringes x 2 | any  | n/a | n/a | 
+| **Circuit and microcontroller**|                                                |              |              |                                                
+| 12V power supply    | any | [RS link](https://uk.rs-online.com/web/p/ac-dc-adapters/7023259) | £14 | We use 4-pin DIN connectors (only using 2 pins for power/gnd) instead of the standard connector options: [RS - male]( https://uk.rs-online.com/web/p/products/5336742/) / [RS - female](https://uk.rs-online.com/web/p/products/5332706/) 
+| Breadboard | any  | n/a | n/a | 
+| Jumper Cables | any  | n/a | n/a | 
+| 560 \ohm resistpr | any | n/a | n/a |
