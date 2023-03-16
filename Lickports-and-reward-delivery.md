@@ -59,3 +59,9 @@
 | Jumper Cables | any  | n/a | n/a | 
 | 560 &Omega; resistors | any | n/a | n/a |
 | Microcontroller | Arduino Nano Every | [ThePiHut link](https://thepihut.com/products/arduino-nano-every-with-headers?variant=32106484629566&currency=GBP&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&gclid=Cj0KCQiA6LyfBhC3ARIsAG4gkF89qNj2vo80kTpjZXFoWHwUzJ4VPZQzHi8FT-0X8iULlXDuwSWRJq8aAufbEALw_wcB) | £14.50 | Any microncontroller that can perform [external interrupts](https://www.arduino.cc/reference/en/language/functions/external-interrupts/attachinterrupt/) should work using our code logic.
+
+
+## Arduino input and output mapping
+Wheel - D18 D19 on nano every for tracking both forward and backward rotation 
+Lickport IR detection - D2 for left and D3 for right 
+Solenoid - D11 for left tube and D12 for right tube
