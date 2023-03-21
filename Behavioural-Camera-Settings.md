@@ -9,3 +9,5 @@ The preliminary software we use is Arducam cumstomized software: https://www.ard
 For recordings in Bonsai, you will need node: (specific node parameters + image)
 
 The current setting is 2560*1440 at 30FPS.
+
+Driver: https://drive.google.com/file/d/1nbZ7Sk_9qW0N86cLGdtZsKqpt0wHx_GN/view?usp=share_link
