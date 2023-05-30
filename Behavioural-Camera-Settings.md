@@ -1,6 +1,9 @@
 The current setup is Raspberry Pi HQ camera + 6mm Wide Angle Lens + Aruducam Adapter(due to Raspberry Pi out of stock).
+The camera and adpater is installed on 3D printed covers/holders are saved in the repo. 
+![IMG_5009](https://github.com/SaleemLab/MatrixRigs/assets/61952184/43dfe109-42ff-451b-9d1a-c442a6976a96)
 
-The camera and adpater is installed on 3D printed covers/holders are saved in the repo.
+
+
 
 The preliminary software we use is Arducam cumstomized software: https://www.arducam.com/downloads/app/AMCap.exe
 Driver to fix some issues (also in the repo): https://drive.google.com/file/d/1nbZ7Sk_9qW0N86cLGdtZsKqpt0wHx_GN/view?usp=share_link
