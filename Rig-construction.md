@@ -27,9 +27,15 @@ Thor labs posts + connector to attach lickport.
 
 
 **Camera** \
-Lens \ Raspberry Pi HQ camera 6mm Lens https://thepihut.com/products/raspberry-pi-high-quality-camera-lens
-Camera \ Raspberry Pi HQ camera module https://thepihut.com/products/raspberry-pi-high-quality-camera-module
-Arducam USB adapter for raspberry HQ camera module \  https://www.amazon.co.uk/Arducam-CSI-UVC-Camera-Adapter-Raspberry/dp/B08NVG2CY4/ref=cm_cr_arp_d_product_top?ie=UTF8
+Lens \ 
+Raspberry Pi HQ camera 6mm Lens https://thepihut.com/products/raspberry-pi-high-quality-camera-lens
+
+Camera \ 
+Raspberry Pi HQ camera module https://thepihut.com/products/raspberry-pi-high-quality-camera-module
+
+Arducam USB adapter for raspberry HQ camera module \  
+https://www.amazon.co.uk/Arducam-CSI-UVC-Camera-Adapter-Raspberry/dp/B08NVG2CY4/ref=cm_cr_arp_d_product_top?ie=UTF8
+
 3D printed part to angle \
 
 
