@@ -2,10 +2,10 @@ Temporary list of parts
 
 
 ///
-**Rig**\
+**Rig** \
 Screens\
 Screen holders\
-Breadboard\
+Breadboard
 
 **Wheel**\
 Axles\
@@ -14,10 +14,10 @@ bearing holders\
 Thor labs posts for bearing holders\
 Wheel parts + polycarbonate + silicone texture\
 Thor labs posts for wheel mounts\
-35deg wheel mounts\
+35deg wheel mounts
 
 **Lickport positioning**\
 Optical rail \
 Perpendicular carrier\
 Rail carrier\
-Thor labs posts + connector to attach lickport.\
+Thor labs posts + connector to attach lickport.
