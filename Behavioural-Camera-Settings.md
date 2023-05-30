@@ -7,6 +7,8 @@ The preliminary software we use is Arducam cumstomized software: https://www.ard
 (image of interface and how to use it)
 
 For recordings in Bonsai, you will need node: (specific node parameters + image)
+![image](https://github.com/SaleemLab/MatrixRigs/assets/61952184/c27e9924-a963-46af-9202-ca85af208a3a)
+
 
 The current setting is 2560*1440 at 30FPS.
 
