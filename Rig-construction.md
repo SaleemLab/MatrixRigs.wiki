@@ -26,8 +26,10 @@ Rail carrier\
 Thor labs posts + connector to attach lickport.
 
 
-**Camera**
+**Camera** \
 Lens \
 Camera \
 USB adapter \
-3D printed part \
+3D printed part to angle \
+
+
