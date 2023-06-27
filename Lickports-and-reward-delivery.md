@@ -65,3 +65,8 @@
 Wheel - D18 D19 on nano every for tracking both forward and backward rotation 
 Lickport IR detection - D2 for left and D3 for right 
 Solenoid - D11 for left tube and D12 for right tube
+
+
+## Lickport maintenance
+Cleaning: flush tubing at least twice per week - warm soapy water followed by distilled water.
+Tubing and connectors can also be left to soak in warm soapy water.
